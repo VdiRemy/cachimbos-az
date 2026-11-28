@@ -7,7 +7,6 @@ import {
   Sparkles,
   Check,
   Compass,
-  Instagram,
   ChevronLeft,
   ChevronRight,
 } from 'lucide-react';
@@ -551,7 +550,19 @@ export default function App() {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-[#150E0A] hover:bg-[#1F150F] border border-[#38261B] text-[#F4ECE1] text-xs uppercase tracking-[0.18em] transition-all"
               >
-                <Instagram className="w-4 h-4 text-[#D48C3B]" />
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  className="w-4 h-4 text-[#D48C3B]"
+                >
+                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                </svg>
                 <span>@cachimbos_az</span>
               </a>
             </div>
